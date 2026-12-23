@@ -97,7 +97,13 @@
 </header>
 
 <section class="selected-highlights" aria-labelledby="highlights-title">
+<div class="highlight-heading">
 <h2 id="highlights-title">Selected Highlights</h2>
+<div class="highlight-controls" hidden>
+<button type="button" aria-label="Previous highlights">←</button>
+<button type="button" aria-label="Next highlights">→</button>
+</div>
+</div>
 <ul class="highlight-list" role="list">
 <li><a href="https://arxiv.org/abs/2611.10847" target="_blank" rel="noopener noreferrer">
 <span class="highlight-label">Research <span class="highlight-end">Preprint<svg class="highlight-arrow" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12 12 4M6 4h6v6"/></svg></span></span>
@@ -134,7 +140,7 @@
 <section aria-labelledby="research-title" class="content-section" id="research">
 <div class="section-heading"><span aria-hidden="true" class="section-number">02</span><h2 id="research-title">Research Experience</h2></div>
 <div class="research-interests">
-<p>My interests span deep learning, particularly computer vision, language models, and generative modeling. I'm drawn to understanding how neural networks learn and represent information, with a growing focus on mechanistic interpretability and generalization. My research so far has involved semantic segmentation, generative augmentation, and rigorous model evaluation.</p>
+<p>My research interests lie in deep learning, particularly computer vision, language models, and generative modeling. I'm interested in how neural networks learn, represent information, and generalize beyond their training distributions, with a growing interest in mechanistic interpretability. My research to date has focused on semantic segmentation, synthetic data augmentation, and model evaluation.</p>
 </div>
 <article class="timeline-entry">
 <h3 class="timeline-title">Independent Researcher — Land-Use Segmentation and Generative Augmentation</h3>
@@ -243,7 +249,7 @@
         <p class="project-description">Built a multi-agent platform that uses market data, SEC filings, news, and quantitative analysis to produce equity research reports with source citations.</p>
         <ul class="detail-list">
           <li>Orchestrated conditional routing, parallel data collection, human approval, and critic-guided report revision in LangGraph.</li>
-          <li>Combined dense and BM25 retrieval using Reciprocal Rank Fusion, then reranked passages with the FlashRank cross-encoder. On a 15-question set covering filings and news, hits rose from 13/15 in the top three passages to 15/15 in the top four after tuning.</li>
+          <li>Combined dense and BM25 retrieval using Reciprocal Rank Fusion, then reranked passages with the FlashRank cross-encoder.</li>
           <li>Computed volatility, historical Value at Risk, and drawdown deterministically. Served the workflow through FastAPI and Streamlit with SQLite checkpoints, Docker Compose, and automated CI tests.</li>
         </ul>
         <p class="project-stack">Python, LangGraph, LangChain, ChromaDB, BM25, FlashRank, FastAPI, Streamlit, SQLite, Docker Compose, GitHub Actions</p>
@@ -383,7 +389,7 @@
 <section aria-labelledby="beyond-title" class="content-section" id="beyond">
 <div class="section-heading"><span aria-hidden="true" class="section-number">09</span><h2 id="beyond-title">Beyond the Lab</h2></div>
 <div class="beyond-copy">
-<p>Beyond academics and technology, I've always enjoyed being involved in leadership, public speaking, and extracurricular activities. During my first year at Thapathali Campus, I ran for a position in the Free Student Union (FSU) election, narrowly missing out by the smallest of margins. Earlier, I was elected school captain and earned recognition in public speaking, alongside several sporting achievements throughout my student years.</p>
+<p>Beyond academics and technology, I've always enjoyed leadership, public speaking, and community involvement. During my first year at Thapathali Campus, I contested the Free Student Union election, narrowly missing out. Earlier, I served as school captain and earned recognition in public speaking and sports.</p>
 <p>Looking ahead, I genuinely want to contribute to something beyond my own growth. I'm eager to volunteer, support community initiatives, and dedicate my time to causes where I can make a difference. Whether through mentoring, organizing, or simply helping where I'm needed, I want to give back to society without expecting anything in return. My willingness to contribute goes beyond my professional interests or personal ambitions.</p>
 </div>
 </section>

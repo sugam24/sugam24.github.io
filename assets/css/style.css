@@ -148,7 +148,11 @@ h1 { font: 400 clamp(52px, 5.5vw, 98px)/1.08 var(--serif); letter-spacing: -.055
 }
 
 .selected-highlights { padding: 14px 0 18px; border-top: 1px solid var(--line); }
-.selected-highlights h2 { margin-bottom: 10px; font-size: 1.125rem; letter-spacing: 0; }
+.highlight-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
+.highlight-controls { display: flex; gap: 8px; }
+.highlight-controls button { background: transparent; color: var(--accent); border: 1px solid var(--line); border-radius: 50%; width: 36px; height: 36px; padding: 0; font: 1.25rem/1 var(--sans); }
+.highlight-controls button:disabled { opacity: .4; }
+.selected-highlights h2 { font-size: 1.125rem; letter-spacing: 0; }
 .highlight-list { display: flex; overflow-x: auto; padding: 0 0 6px; list-style: none; scrollbar-width: thin; }
 .highlight-list li { flex: 1 0 min-content; }
 .highlight-list li + li { border-inline-start: 1px solid var(--line); }
@@ -402,6 +406,7 @@ h3 { font: 400 23px/1.4 var(--serif); letter-spacing: -.015em; }
   body { background: white; color: black; font-size: 11pt; }
   .sidebar, .mobile-topbar, .menu-backdrop, .skip-link, .pronounce-button, .theme-toggle, .site-footer > a { display: none !important; }
   .main-content { margin: 0; padding: 0; }
+  .highlight-controls { display: none; }
   .highlight-list { display: grid; grid-template-columns: repeat(2, 1fr); overflow: visible; }
   .masthead { min-height: 40px; }
   .profile-header { padding-block: 24px; }

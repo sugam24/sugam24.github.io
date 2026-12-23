@@ -3,6 +3,28 @@
   const root = document.documentElement;
   root.classList.add('js');
 
+  const highlights = document.querySelector('.highlight-list');
+  const controls = document.querySelector('.highlight-controls');
+  const [previous, next] = controls.querySelectorAll('button');
+
+  function updateHighlightControls() {
+    const end = highlights.scrollWidth - highlights.clientWidth;
+    controls.hidden = end <= 1;
+    previous.disabled = highlights.scrollLeft <= 1;
+    next.disabled = highlights.scrollLeft >= end - 1;
+  }
+
+  function scrollHighlights(direction) {
+    const step = Math.min(highlights.clientWidth, highlights.firstElementChild.offsetWidth);
+    highlights.scrollBy({ left: direction * step });
+  }
+
+  previous.addEventListener('click', () => scrollHighlights(-1));
+  next.addEventListener('click', () => scrollHighlights(1));
+  highlights.addEventListener('scroll', updateHighlightControls);
+  new ResizeObserver(updateHighlightControls).observe(highlights);
+  updateHighlightControls();
+
   const themeToggle = document.getElementById('theme-toggle');
   const themeColor = document.querySelector('meta[name="theme-color"]');
 
