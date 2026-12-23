@@ -248,16 +248,17 @@
       </article>
       <article class="project-entry">
         <h4>ProbeNet</h4>
-        <p class="project-meta">Data Engineering · Real-Time Streaming · Network Observability · <strong class="project-status">Ongoing</strong></p>
-        <p class="project-description">Building a network observability platform that ingests live RIPE Atlas measurements from around the world, with Nepal as the initial focus for analyzing latency, packet loss, and collection continuity.</p>
+        <p class="project-meta">Data Engineering · Real-Time Streaming · Network Observability</p>
+        <p class="project-description">Built a platform for investigating latency, packet loss, and gaps in RIPE Atlas data. A Streamlit dashboard lets users trace network incidents to individual probes and measurements.</p>
         <ul class="detail-list">
-          <li>Built an asynchronous WebSocket collector with Pydantic validation, bounded queues, reconnection backoff, and normalized ping records.</li>
-          <li>Designed PostgreSQL storage with SQLAlchemy and Alembic for idempotent writes and conflict auditing. Exposed network analytics and collection health through FastAPI and Streamlit.</li>
-          <li>Added automated tests and CI, and documented best-effort delivery limits. A local M2 acceptance run processed 31,700 ping events at about 173.7 events per second. The M2 baseline recorded 37 passing tests.</li>
+          <li>Streamed live ping results through Kafka into PostgreSQL and ClickHouse. Used Airflow to orchestrate resumable historical imports and dbt to test warehouse data.</li>
+          <li>Tested crash recovery by stopping the consumer after it wrote 64 events but before it committed its Kafka offset. After replay, both databases held all 1,376 unique events with zero Kafka lag.</li>
+          <li>Rebuilt ClickHouse from a Parquet archive of 2,126 observations and verified that hourly results matched PostgreSQL.</li>
         </ul>
-        <p class="project-stack">Python, asyncio, WebSockets, Pydantic, PostgreSQL, SQLAlchemy, Alembic, FastAPI, Streamlit, Docker Compose, pytest, GitHub Actions</p>
+        <p class="project-stack">Python, Kafka, PostgreSQL, ClickHouse, Apache Airflow, dbt, Parquet, FastAPI, Streamlit, Docker Compose</p>
         <p class="resource-links">
           <a href="https://github.com/sugam24/PROBENET" target="_blank" rel="noopener noreferrer" aria-label="ProbeNet on GitHub">GitHub</a>
+          <a href="https://github.com/sugam24/PROBENET/blob/main/docs/release_acceptance.md" target="_blank" rel="noopener noreferrer">Recovery test results</a>
         </p>
       </article>
       <article class="project-entry">
@@ -350,7 +351,7 @@
 <article class="credential-entry">
 <h3 class="small-label">Professional Affiliation</h3>
 <p class="credential-affiliation"><strong>Registered Engineer</strong> · <a class="affiliation-link" href="https://nec.gov.np/" target="_blank" rel="noopener noreferrer">Nepal Engineering Council (NEC)</a></p>
-<p class="credential-meta">Registration No.: To be updated</p>
+<p class="credential-meta">Registration Number: <a class="affiliation-link" href="https://nec.gov.np/registration/102771?programName=Computer%20Engineering" target="_blank" rel="noopener noreferrer" aria-label="Verify NEC registration number 102771">102771</a></p>
 </article>
 <article class="credential-entry">
 <h3 class="credential-title">Leadership Certificate</h3>
